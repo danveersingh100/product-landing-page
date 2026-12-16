@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Ceramic dripper spiral ribs">
+<rect width="1000" height="1000" fill="#F2EFE9"/>
+<circle cx="500" cy="500" r="400" fill="#E3DED3"/>
+<g fill="none" stroke="#1F4B45" stroke-width="14" stroke-linecap="round">
+<circle cx="500" cy="500" r="300"/><circle cx="500" cy="500" r="230"/><circle cx="500" cy="500" r="160"/><circle cx="500" cy="500" r="90"/></g>
+<circle cx="500" cy="500" r="36" fill="#E2B33C"/>
+</svg>
